@@ -6,3 +6,15 @@ min_version = "2026.11.9"
 
 [tools]
 gitleaks = "8.30.1"
+# Lint tools run by the shared lint workflow (DevSecNinja/.github
+# .github/workflows/lint.yml), pinned and Renovate-managed (mise manager).
+# The workflow installs them from this config.
+dprint = "0.65.0"
+yamlfmt = "0.21.0"
+actionlint = "1.7.12"
+shellcheck = "0.11.0"
+shfmt = "3.14.1"
+"pipx:yamllint" = "1.38.0"
+trivy = "0.76.2"
+zizmor = "1.32.0"
+"pipx:checkov" = "3.4.6"
